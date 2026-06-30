@@ -1,0 +1,12 @@
+# 编译输出
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.spec
+
+# 敏感配置
+config.json
+memory.db
