@@ -1,0 +1,55 @@
+2026-07-08 21:48:16,532 [INFO] AI Chat 启动
+2026-07-08 21:48:32,638 [ERROR] 未捕获异常
+Traceback (most recent call last):
+  File "E:\AI-voice-project\chat-1\main.py", line 1608, in go_to_settings
+    self.new_chat()
+  File "E:\AI-voice-project\chat-1\main.py", line 1172, in new_chat
+    self.select_chat(chat_id)
+  File "E:\AI-voice-project\chat-1\main.py", line 1224, in select_chat
+    self._hide_typing()
+  File "E:\AI-voice-project\chat-1\main.py", line 840, in _hide_typing
+    if self._typing_timer:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatWindow' object has no attribute '_typing_timer'
+2026-07-08 21:53:48,748 [INFO] AI Chat 启动
+2026-07-08 21:53:56,596 [ERROR] 未捕获异常
+Traceback (most recent call last):
+  File "E:\AI-voice-project\chat-1\main.py", line 1194, in on_chat_selected
+    self.select_chat(chat_id)
+  File "E:\AI-voice-project\chat-1\main.py", line 1234, in select_chat
+    self._hide_typing()
+  File "E:\AI-voice-project\chat-1\main.py", line 840, in _hide_typing
+    if self._typing_timer:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatWindow' object has no attribute '_typing_timer'
+2026-07-08 21:53:59,156 [ERROR] 未捕获异常
+Traceback (most recent call last):
+  File "E:\AI-voice-project\chat-1\main.py", line 1194, in on_chat_selected
+    self.select_chat(chat_id)
+  File "E:\AI-voice-project\chat-1\main.py", line 1234, in select_chat
+    self._hide_typing()
+  File "E:\AI-voice-project\chat-1\main.py", line 840, in _hide_typing
+    if self._typing_timer:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatWindow' object has no attribute '_typing_timer'
+2026-07-08 21:54:08,564 [ERROR] 未捕获异常
+Traceback (most recent call last):
+  File "E:\AI-voice-project\chat-1\main.py", line 1194, in on_chat_selected
+    self.select_chat(chat_id)
+  File "E:\AI-voice-project\chat-1\main.py", line 1234, in select_chat
+    self._hide_typing()
+  File "E:\AI-voice-project\chat-1\main.py", line 840, in _hide_typing
+    if self._typing_timer:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatWindow' object has no attribute '_typing_timer'
+2026-07-08 22:23:56,077 [INFO] AI Chat 启动
+2026-07-08 22:24:09,822 [ERROR] 未捕获异常
+Traceback (most recent call last):
+  File "E:\AI-voice-project\chat-1\main.py", line 1200, in on_chat_selected
+    self.select_chat(chat_id)
+  File "E:\AI-voice-project\chat-1\main.py", line 1240, in select_chat
+    self._hide_typing()
+  File "E:\AI-voice-project\chat-1\main.py", line 846, in _hide_typing
+    if self._typing_timer:
+       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ChatWindow' object has no attribute '_typing_timer'
